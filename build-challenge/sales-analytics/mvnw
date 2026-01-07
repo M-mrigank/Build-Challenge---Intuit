@@ -1,0 +1,25 @@
+#!/bin/sh
+# ----------------------------------------------------------------------------
+# Maven Wrapper startup script (POSIX)
+#
+# This project uses the Apache Maven Wrapper so contributors don't need to
+# install Maven globally. You only need a JDK on your machine.
+#
+# It downloads the configured Maven distribution (once) and then runs it.
+# ----------------------------------------------------------------------------
+
+set -e
+
+# Resolve project base dir to the folder containing this script
+MAVEN_PROJECTBASEDIR="$(cd "$(dirname "$0")" && pwd)"
+
+WRAPPER_JAR="$MAVEN_PROJECTBASEDIR/.mvn/wrapper/maven-wrapper.jar"
+
+# Pick java
+if [ -n "$JAVA_HOME" ] && [ -x "$JAVA_HOME/bin/java" ]; then
+  JAVA_EXE="$JAVA_HOME/bin/java"
+else
+  JAVA_EXE="java"
+fi
+
+exec "$JAVA_EXE"   -Dmaven.multiModuleProjectDirectory="$MAVEN_PROJECTBASEDIR"   -classpath "$WRAPPER_JAR"   org.apache.maven.wrapper.MavenWrapperMain "$@"

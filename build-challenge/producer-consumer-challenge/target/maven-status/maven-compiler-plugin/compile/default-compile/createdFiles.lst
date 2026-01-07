@@ -1,0 +1,8 @@
+mrigank\challenge1\DataTransferManager.class
+mrigank\challenge1\QueueStatus.class
+mrigank\challenge1\Consumer.class
+mrigank\challenge1\Item.class
+mrigank\challenge1\exception\QueueClosedException.class
+mrigank\challenge1\SharedQueue.class
+mrigank\challenge1\Main.class
+mrigank\challenge1\Producer.class
